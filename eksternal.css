@@ -1,0 +1,85 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+.hero {
+  background: #1e40af;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  background: #2563eb;
+}
+
+.navbar a {
+  color: white;
+  padding: 15px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background: #1e3a8a;
+  transform: scale(1.1);
+}
+
+/* CONTENT */
+.content {
+  padding: 20px;
+}
+
+/* JADWAL */
+.jadwal {
+  display: none;
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* TAMPIL SAAT DIKLIK */
+.jadwal:target {
+  display: block;
+}
+
+/* DEFAULT (SENIN SAAT PERTAMA BUKA) */
+.default {
+  display: block;
+}
+
+/* LIST */
+.jadwal ul {
+  margin-top: 15px;
+}
+
+.jadwal li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid #2563eb;
+  transition: 0.3s;
+}
+
+.jadwal li:hover {
+  background: #dbeafe;
+  margin-left: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background: #1e40af;
+  color: white;
+}
